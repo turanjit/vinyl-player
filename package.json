@@ -1,0 +1,31 @@
+{
+  "name": "vinyl-player",
+  "version": "1.0.0",
+  "description": "Vinyl Player",
+  "main": "main.js",
+  "author": "Vinyl Player",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.local.vinylplayer",
+    "productName": "Vinyl Player",
+    "files": [
+      "main.js",
+      "index.html",
+      "icon.ico"
+    ],
+    "win": {
+      "icon": "icon.ico",
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    }
+  }
+}
