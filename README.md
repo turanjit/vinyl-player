@@ -2,7 +2,7 @@
 
 A music player for Windows that behaves like a turntable. Put on one album, listen to Side A, flip the record, listen to Side B.
 
-![Vinyl Player screenshot](screenshot.jpg)
+![Vinyl Player screenshot](Screenshot.jpg)
 
 ## Features
 
